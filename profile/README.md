@@ -27,24 +27,38 @@ Our goal is **not** to make every government operate the same system. It is to s
 
 ## How the pieces fit together
 
-```text
-Common public-sector needs
-          │
-          ▼
-Open specifications and shared domain models
-          │
-          ▼
-Processes, decision rules, and API contracts
-          │
-          ▼
-Public Sector Capabilities (PSCs)
-          │
-          ├── Reference implementations and examples
-          ├── Conformance tests and implementation guidance
-          └── Jurisdiction-specific profiles and integrations
-          │
-          ▼
-Independent public-sector implementations
+```mermaid
+flowchart TD
+    A["Common public-sector needs"]
+    B["Open specifications and shared domain models"]
+    C["Processes, decision rules, and API contracts"]
+    D["Public Sector Capabilities (PSCs)"]
+
+    E["Reference implementations and examples"]
+    F["Conformance tests and implementation guidance"]
+    G["Jurisdiction-specific profiles and integrations"]
+
+    H["Independent public-sector implementations"]
+
+    A --> B
+    B --> C
+    C --> D
+
+    D --> E
+    D --> F
+    D --> G
+
+    E --> H
+    F --> H
+    G --> H
+
+    classDef primary fill:#164e63,color:#ffffff,stroke:#0891b2,stroke-width:2px
+    classDef supporting fill:#f0f9ff,color:#164e63,stroke:#7dd3fc
+    classDef outcome fill:#166534,color:#ffffff,stroke:#22c55e,stroke-width:2px
+
+    class A,B,C,D primary
+    class E,F,G supporting
+    class H outcome
 ```
 
 Specifications should be implementable without dependence on FPSOT software. Reference implementations demonstrate one way to meet the contracts; jurisdiction profiles capture legal and administrative differences without unnecessarily duplicating common mechanics.
