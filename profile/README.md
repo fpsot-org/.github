@@ -1,44 +1,90 @@
 <p align="center">
-  <img src="fpsot-logo.svg" alt="FPSOT emblem" width="160">
+  <img src="./fpsot-logo.svg" alt="FPSOT emblem" width="160">
 </p>
 
-# FPSOT – Foundation for Public Sector Open Technology
+# FPSOT — Foundation for Public Sector Open Technology
 
-> **Where Public Sector Meets Open Innovation.**
+> **Governments share common responsibilities. They shouldn't have to solve the same problems independently.**
 
-The **Foundation for Public Sector Open Technology (FPSOT)** is a non-profit initiative helping governments and public institutions adopt, build, and sustain free and open technologies. We believe public services should run on software that is transparent, interoperable, and community-owned. FPSOT works at both ends of that problem: the policy and procurement frameworks that make open technology adoptable, and the code and reference implementations that make it deployable.
+**FPSOT develops open specifications and reusable public-sector capabilities so public institutions can build better digital services together.**
 
----
+Across jurisdictions, public institutions repeatedly manage applications, registries, permits, decisions, fees, records, and compliance. Their legal requirements may differ, but many of the underlying data models, processes, and technical needs are shared.
 
-## What we do
+FPSOT is an early-stage, open initiative working to make those common building blocks available for independent adoption, improvement, and implementation.
 
-- 🏛️ **Support the public sector**
-  Guidance, reference architectures, and best practices for governments adopting open source and open standards.
+**[Website & specifications](https://fpsot.org/)** · **[En français](https://fpsot.org/fr/)** · **[GitHub repositories](https://github.com/orgs/fpsot-org/repositories)**
 
-- 🧩 **Build and maintain open technology**
-  Reusable, government-grade open source components and reference implementations.
+## What we build
 
-- 📜 **Advocate for policy change**
-  Procurement, funding, and legal frameworks that prioritize open technologies and digital sovereignty.
+| Area | Purpose |
+| --- | --- |
+| **Open specifications** | Clear, versioned requirements for data, APIs, security, interoperability, accessibility, and public-sector operations. |
+| **Public Sector Capabilities (PSCs)** | Reusable models for functions shared by public institutions, such as registries, applications, decisions, and fees. |
+| **Reference implementations** | Open components and examples that show how specifications can be implemented, without prescribing a single vendor or technology stack. |
+| **Conformance and guidance** | Testing approaches, implementation guidance, and evidence that can make interoperability and procurement requirements independently verifiable. |
 
-- 🎓 **Educate and connect**
-  Learning resources, worked examples, and communities of practice for public servants, vendors, and open-source contributors.
+Our goal is **not** to make every government operate the same system. It is to share what can be shared, preserve what must remain jurisdiction-specific, and allow independent implementations.
 
-## What we're working on first
+## How the pieces fit together
 
-- **Reference architectures** for modern public-sector systems
-- **Policy & procurement templates** for FOSS-friendly RFPs
-- **Sample projects** showing how to build "government-ready" systems with open technologies
-- **Migration playbooks** for moving from proprietary stacks to open source
+```text
+Common public-sector needs
+          │
+          ▼
+Open specifications and shared domain models
+          │
+          ▼
+Processes, decision rules, and API contracts
+          │
+          ▼
+Public Sector Capabilities (PSCs)
+          │
+          ├── Reference implementations and examples
+          ├── Conformance tests and implementation guidance
+          └── Jurisdiction-specific profiles and integrations
+          │
+          ▼
+Independent public-sector implementations
+```
 
----
+Specifications should be implementable without dependence on FPSOT software. Reference implementations demonstrate one way to meet the contracts; jurisdiction profiles capture legal and administrative differences without unnecessarily duplicating common mechanics.
+
+## Explore the work
+
+| Starting point | What it covers |
+| --- | --- |
+| [**Registry**](https://fpsot.org/registry/) · [Source](https://github.com/fpsot-org/fpsot-spec-registry) | Filings, historical state, ownership, entitlements, visibility, and jurisdiction profiles. |
+| [**Decisions**](https://fpsot.org/decisions/) · [Source](https://github.com/fpsot-org/fpsot-spec-decisions) | Decision records, rule versions, reasons, human review, and engine-independent contracts. |
+| [**Applications**](https://fpsot.org/applications/) · [Source](https://github.com/fpsot-org/fpsot-spec-applications) | Forms, submissions, receipts, requests for information, and applicant status. |
+| [**Fees**](https://fpsot.org/fees/) · [Source](https://github.com/fpsot-org/fpsot-spec-fees) | Fee schedules, quotes, payment boundaries, receipts, refunds, and reconciliation. |
+| [**Appointments**](https://fpsot.org/appointments/) | Bookings, schedules, queues, and virtual waiting rooms. |
+| [**Case**](https://fpsot.org/case/) | Case ownership, evidence, deadlines, hearings, and reviews. |
+| [**All published specifications**](https://fpsot.org/) | The broader technical and operational foundation (25 specifications as of December 8, 2026). |
+
+**Status note:** Published specifications are not, by themselves, evidence of production deployments or certification. Check each repository and published version for its current scope and maturity.
+
+## Principles
+
+- **Open and independently implementable.** Specifications and interfaces should be reusable by different public organizations, vendors, and open-source communities.
+- **Interoperable by design.** Favor established standards, explicit contracts, portable data, and verifiable behavior.
+- **Shared where possible, local where necessary.** Keep common mechanics separate from legal, jurisdictional, and institutional requirements.
+- **Vendor-neutral.** Conformance should depend on evidence, not on purchasing software from a particular provider.
+- **Secure, accessible, and multilingual.** These are design concerns from the beginning, not optional enhancements.
+- **Governed in the open.** Make proposals, decisions, versions, and contributions inspectable wherever practical.
 
 ## Get involved
 
-FPSOT is at an early stage, and the people who show up now will shape its direction.
+You don't have to write code to contribute. Public servants, domain specialists, legal and procurement experts, designers, accessibility specialists, security reviewers, and developers all have useful expertise to offer.
 
-- 💬 **Have an idea or question?** [Open an issue](https://github.com/fpsot-org/.github/issues) — this repo is our front door while the project takes shape.
-- 🛠️ **Want to contribute?** Documentation, examples, and code are all welcome; start with an issue so we can point you in the right direction.
-- 🌍 **Work in the public sector?** We'd especially like to hear from you — [say hello in an issue](https://github.com/fpsot-org/.github/issues).
+1. **Explore** the [specification catalog](https://fpsot.org/) and the [repositories](https://github.com/orgs/fpsot-org/repositories).
+2. **Discuss** a gap, use case, or proposed change in the relevant repository's issues, or [start a general conversation](https://github.com/fpsot-org/.github/issues).
+3. **Contribute** corrections, examples, requirements, implementation feedback, or code through a pull request.
+4. **Collaborate** on realistic public-sector use cases, jurisdiction profiles, and independent conformance approaches.
 
-Visit our website at [fpsot.org](https://fpsot.org) (English and [French](https://fpsot.org/fr/)).
+FPSOT is developing in the open. Its governance, organizational arrangements, and adoption evidence should be evaluated from the public material available at the time of use.
+
+---
+
+**Build on what we share. Adapt what makes your institution unique.**
+
+[**fpsot.org**](https://fpsot.org/) · [**Version française**](https://fpsot.org/fr/) · [**GitHub organization**](https://github.com/fpsot-org)
